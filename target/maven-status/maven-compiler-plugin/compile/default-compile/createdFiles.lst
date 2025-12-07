@@ -1,0 +1,6 @@
+com\brasilburger\Burger.class
+com\brasilburger\Menu.class
+com\brasilburger\Complement.class
+com\brasilburger\Main.class
+com\brasilburger\BurgerDAO.class
+com\brasilburger\DatabaseConnection.class
