@@ -11,3 +11,15 @@ Application console simple pour g‚rer les burgers, menus et compl‚ments.
 ## Comment ex‚cuter : 
 1. Compiler : `javac src/main/java/com/brasilburger/*.java` 
 2. Ex‚cuter : `java -cp src/main/java com.brasilburger.Main` 
+## Fonctionnalit‚s Menu et Complement ? 
+- Cr‚ation de menu avec burgers et compl‚ments 
+- Calcul automatique du prix total 
+- Archivage des menus 
+- Gestion complŠte des compl‚ments 
+ 
+## Architecture SOLID respect‚e : 
+1. **Single Responsibility** : Chaque classe a une seule responsabilit‚ 
+2. **Open/Closed** : Extensible via interfaces 
+3. **Liskov Substitution** : Les services peuvent ˆtre substitu‚s 
+4. **Interface Segregation** : Interfaces sp‚cifiques par service 
+5. **Dependency Inversion** : D‚pendances inject‚es 
